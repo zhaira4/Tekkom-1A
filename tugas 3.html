@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f3f3f3;
+            color: #222;
+            padding: 30px 40px;
+        }
+
+        .judul-atas {
+            font-size: 22px;
+            margin-bottom: 20px;
+            text-decoration: underline;
+        }
+
+        .layout {
+            width: 100%;
+            max-width: 1200px;
+            background: #fff;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 8px rgba(0,0,0,0.08);
+            margin: auto;
+        }
+
+        .header {
+            background: #d89a05;
+            color: white;
+            text-align: center;
+            font-size: 34px;
+            font-weight: bold;
+            padding: 18px 10px;
+        }
+
+        .content {
+            display: flex;
+            min-height: 600px;
+        }
+
+        .sidebar {
+            width: 250px;
+            background: #0f1730;
+            color: white;
+            padding: 18px;
+        }
+
+        .sidebar h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .main {
+            flex: 1;
+            padding: 20px 24px;
+            background: #fff;
+        }
+
+        .main h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .banner-img {
+            width: 100%;
+            max-width: 760px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            display: block;
+            margin-bottom: 14px;
+        }
+
+        .desc {
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        .section-title {
+            font-size: 22px;
+            margin: 12px 0 10px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        thead th {
+            background: #d89a05;
+            color: white;
+            padding: 10px;
+            border: 1px solid #d89a05;
+            text-align: left;
+        }
+
+        tbody td {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #fafafa;
+        }
+
+        .footer {
+            background: #d85a45;
+            color: white;
+            text-align: center;
+            padding: 10px 15px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 900px) {
+            .content {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+
+            .main h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <div class="header">Teknologi Informasi</div>
+
+        <div class="content">
+            <aside class="sidebar">
+                <h3>Program Studi</h3>
+                <ul>
+                    <li>D3 Teknik Komputer</li>
+                    <li>D3 Manajemen Informatika</li>
+                    <li>D4 Teknologi Rekayasa Perangkat Lunak</li>
+                </ul>
+            </aside>
+
+            <main class="main">
+                <h2>Selamat Datang</h2>
+
+                <img src="pnp.png" alt="Gambar Teknologi Informasi" class="banner-img">
+
+                <p class="desc">
+                    Jurusan Teknologi Informasi menghasilkan tenaga profesional di bidang teknologi informasi,
+                    khususnya dalam pengelolaan sistem berbasis komputer yang mampu beradaptasi di berbagai
+                    sektor industri modern. Fasilitas yang tersedia meliputi ruang kelas ber-AC, laboratorium
+                    komputer dengan spesifikasi tinggi, serta lingkungan belajar yang nyaman dan kondusif.
+                </p>
+
+                <div class="section-title">Akreditasi Program Studi</div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 60px;">No</th>
+                            <th>Program Studi</th>
+                            <th style="width: 100px;">Jenjang</th>
+                            <th style="width: 140px;">Akreditasi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Teknik Komputer</td>
+                            <td>D3</td>
+                            <td>Baik Sekali</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Manajemen Informatika</td>
+                            <td>D3</td>
+                            <td>Unggul</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Teknologi Rekayasa Perangkat Lunak</td>
+                            <td>D4</td>
+                            <td>Baik Sekali</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+        </div>
+
+        <div class="footer">Copyright © 2026 Teknologi Informasi PNP</div>
+    </div>
+</body>
+</html>
